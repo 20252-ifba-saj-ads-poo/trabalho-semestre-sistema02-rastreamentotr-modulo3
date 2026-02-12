@@ -68,15 +68,27 @@ public class MasterController {
     }
 
     @FXML
+    void showCadPassagem(ActionEvent event) {
+        limparBotoes(event.getSource());
+        showFXMLFile("CadPassagem.fxml");
+    }
+
+    @FXML
     void showAutores(ActionEvent event) {
         limparBotoes(event.getSource());
         showFXMLFile("CadAutor.fxml");
     }
 
     @FXML
-    void showLivros(ActionEvent event) {
+    void showPassagens(ActionEvent event) {
         limparBotoes(event.getSource());
-        showFXMLFile("CadLivro.fxml");
+        showFXMLFile("ComprovantePassagem.fxml");
+    }
+
+    @FXML
+    void showRastrearOnibus(ActionEvent event) {
+        limparBotoes(event.getSource());
+        showFXMLFile("RastrearOnibus.fxml");
     }
 
     private void showFXMLFile(String resourceName) {
